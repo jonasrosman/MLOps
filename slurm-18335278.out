@@ -1,0 +1,9 @@
+Running on node: tcn352.local.snellius.surf.nl
+Job ID: 18335278
+/gpfs/home1/scur2357/venv/lib/python3.13/site-packages/torch/_subclasses/functional_tensor.py:276: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:81.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+MLOps Assignment 1 - First Batch Job
+PyTorch version: 2.7.1+cu118
+CUDA available: False
+Matrix multiplication (10x10) took: 0.0081 seconds
+Job finished at: Wed Jan 14 12:56:21 CET 2026
